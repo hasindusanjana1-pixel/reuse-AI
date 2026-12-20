@@ -1,0 +1,8 @@
+venv/
+__pycache__/
+.env
+instance/*.db
+static/uploads/*
+static/generated/*
+!static/uploads/.gitkeep
+!static/generated/.gitkeep
